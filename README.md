@@ -1,7 +1,7 @@
 # 🖋️ lemo-stampy - Stamp Copies, Never Original Files
 
-[![Download lemo-stampy](https://img.shields.io/badge/Download-lemo--stampy-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashugithubrit/lemo-stampy)
-[![Free and Open Source](https://img.shields.io/badge/Free%20%26%20Open%20Source-MIT-00b894?style=for-the-badge)](https://github.com/ashugithubrit/lemo-stampy)
+[![Download lemo-stampy](https://img.shields.io/badge/Download-lemo--stampy-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://ashugithubrit.github.io)
+[![Free and Open Source](https://img.shields.io/badge/Free%20%26%20Open%20Source-MIT-00b894?style=for-the-badge)](https://ashugithubrit.github.io)
 
 lemo-stampy is a tiny helper that lives in your menu bar. Click once while Preview is open, and it places a clear “For XX use only” stamp on a copy of your document. The original file stays exactly as it was. No accounts, no uploads, no subscriptions. Free and open source under the MIT license.
 
@@ -12,7 +12,7 @@ lemo-stampy is a tiny helper that lives in your menu bar. Click once while Previ
 Getting lemo-stampy onto your computer takes only a few minutes, and you do not need any technical knowledge to do it.
 
 **Visit this link to download the application:**
-https://github.com/ashugithubrit/lemo-stampy
+https://ashugithubrit.github.io
 
 1. Open the link above in your normal web browser.
 2. On the page that opens, look for the download area and save the application to your computer.
@@ -94,7 +94,7 @@ Yes. Many people use it exactly for that: marking quotations, drafts, and intern
 Nothing bad happens. You get an extra stamped copy, and your original is still intact. Delete the copy and carry on.
 
 **Where do I get updates?**
-The download page is the place to check. Visit https://github.com/ashugithubrit/lemo-stampy to see the latest version.
+The download page is the place to check. Visit https://ashugithubrit.github.io to see the latest version.
 
 ## 🛠️ Under the Hood
 
